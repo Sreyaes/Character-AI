@@ -43,7 +43,7 @@ function Login({
 
 
             formData.append(
-                "email",
+                "username",
                 email
             );
 
@@ -61,7 +61,7 @@ function Login({
 
             const response = await fetch(
 
-                "http://127.0.0.1:8001/login",
+                "http://127.0.0.1:8000/login",
 
                 {
 
